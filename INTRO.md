@@ -39,6 +39,47 @@ Media Access Control
 - Justt copy the 1st 6 digit with the colon and all and pasted in lookup websites 
 Get all set
 
+MAC address  is used for the network swithing 
 
+
+
+## TCP and the UDP 
+- Transfer control protocol -Connction oriented protocol -HTTP,SSH, FTP
+- UDP - user Datagram Pr otocol - A connectionless protocol -DNS , VoIP
+
+Communication Protocol 
+
+SYN > SYN ACK >ACK 
+Actual mean of this arch -
+
+If we wanna connect to a server , we send a SYN package and if the server is  ready for the aknowledgement , then it return in the form of ACK and once its all done , then we send ACK ,when we really need to connect to that 
+
+Message Transmission and its Acknowledgement 
+
+
+## now Lets Start actually learning it using wireshark (inbuilt)
+<img width="888" height="516" alt="image" src="https://github.com/user-attachments/assets/a409c248-4698-421f-941e-c3c62de5fe8d" />
+
+The above was the data three way handshake btw the files and the server 
+
+## common Ports and protocols 
+
+TCP
+- FTP 21
+- SSH 22
+- Telnet 23
+- SMTP 25
+- DNS 53
+- HTTP 80 / HTTPS 443
+- POP3 110
+- SMB 139+445
+- IMAP 143
+- 
+
+UDC 
+- DNS 53
+- DHCP 67 68
+- TFTP 69
+- SNMP 161
 
 
